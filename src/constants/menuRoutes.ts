@@ -1,0 +1,28 @@
+import { ROUTES } from "@constants/routes";
+import { PERM } from "@constants/permissions";
+
+/**
+ * Mapeia o slug de permissão de cada módulo folha (x_sys.path, refletido pela API
+ * de menu) para a rota do frontend correspondente. O agrupamento e a ordem do menu
+ * são determinados dinamicamente pela hierarquia de x_mod; este mapa apenas resolve
+ * para onde navegar quando uma página já está implementada no frontend.
+ */
+export const MENU_ROUTES: Record<string, string> = {
+  [PERM.DASHBOARD]: ROUTES.DASHBOARD,
+  [PERM.SOLICITACAO_PROCESSOS]: ROUTES.SOLICITACAO_PROCESSOS.LIST,
+  [PERM.EMPREENDIMENTOS]: ROUTES.LICENCIAMENTO.EMPREENDIMENTOS.LIST,
+  [PERM.CONSULTA_PUBLICA]: "/licenciamento/consulta-publica",
+  [PERM.PRE_PROCESSOS]: ROUTES.ANALISE.PRE_PROCESSOS.LIST,
+  [PERM.PAUTA_GERAL]: ROUTES.ANALISE.PAUTA_GERAL.LIST,
+  [PERM.MINHA_PAUTA]: ROUTES.ANALISE.MINHA_PAUTA.LIST,
+  [PERM.PROCESSOS_DEFERIDOS]: "/analise/processos-deferidos",
+  [PERM.ASSINATURA_DIGITAL]: "/analise/assinatura-digital",
+  [PERM.ATIVIDADES]: ROUTES.ADMINISTRACAO.ATIVIDADES.LIST,
+  [PERM.ACTIVITY_GROUP]: ROUTES.ADMINISTRACAO.GRUPO_ATIVIDADES.LIST,
+  [PERM.DETERMINANTES]: ROUTES.ADMINISTRACAO.DETERMINANTES.LIST,
+  [PERM.PORTE_EMPREENDIMENTO]: ROUTES.ADMINISTRACAO.PORTE_EMPREENDIMENTO.LIST,
+  [PERM.POTENCIAL_POLUIDOR]: ROUTES.ADMINISTRACAO.POTENCIAL_POLUIDOR.LIST,
+  [PERM.TIPO_LICENCA]: ROUTES.ADMINISTRACAO.TIPO_LICENCA.LIST,
+  [PERM.TIPO_PROCESSO]: ROUTES.ADMINISTRACAO.TIPO_PROCESSO.LIST,
+  [PERM.UNIDADE_MEDIDA]: ROUTES.ADMINISTRACAO.UNIDADE_MEDIDA.LIST,
+};

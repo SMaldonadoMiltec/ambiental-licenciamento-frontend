@@ -1,0 +1,8 @@
+export const EtapaId = {
+  IMOVEL: 1,
+  EMPREENDIMENTO: 2,
+  CARACTERIZACAO: 3,
+  DOCUMENTACAO: 4,
+  ANALISE_GEO: 5,
+  CONCLUSAO: 6,
+} as const

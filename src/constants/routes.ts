@@ -1,0 +1,101 @@
+export const ROUTES = {
+  MAPA: (fileId: string) => `/mapa/${fileId}`,
+  LOGIN: "/login",
+  DASHBOARD: "/dashboard",
+  NOT_FOUND: "/404",
+  UNAUTHORIZED: "/nao-autorizado",
+  SOLICITACAO_PROCESSOS: {
+    LIST: "/solicitacao-processos",
+    CREATE: "/solicitacao-processos/novo",
+    DETAIL: (id: number | string) => `/solicitacao-processos/visualizar/${id}`,
+    EDIT: (id: number | string) => `/solicitacao-processos/${id}/editar`,
+    RETIFICAR: (id: number | string) => `/solicitacao-processos/${id}/retificar`,
+  },
+  ANALISE: {
+    PRE_PROCESSOS: {
+      LIST: "/analise/pre-processos",
+      DETAIL: (id: number | string) => `/analise/pre-processos/visualizar/${id}`,
+      FORMAR: (id: number | string) => `/analise/pre-processos/${id}/formar`,
+    },
+    MINHA_PAUTA: {
+      LIST: "/analise/minha-pauta",
+      DETAIL: (id: number | string) => `/analise/minha-pauta/visualizar/${id}`,
+      ANALISAR: (id: number | string) => `/analise/minha-pauta/${id}/analisar`,
+      TRAMITAR: (id: number | string) => `/analise/minha-pauta/tramitar/${id}`,
+      CONDICIONANTES: (id: number | string) => `/analise/minha-pauta/${id}/condicionantes`,
+      PARECERES: (id: number | string) => `/analise/minha-pauta/${id}/pareceres`,
+      PARECERES_NOVO: (id: number | string) => `/analise/minha-pauta/${id}/pareceres/novo`,
+      PARECERES_EDITAR: (id: number | string, parecerId: number | string) => `/analise/minha-pauta/${id}/pareceres/${parecerId}/editar`,
+    },
+    PAUTA_GERAL: {
+      LIST: "/analise/pauta-geral",
+      DETAIL: (id: number | string) => `/analise/pauta-geral/visualizar/${id}`,
+      TRAMITAR: (id: number | string) => `/analise/pauta-geral/tramitar/${id}`,
+    },
+  },
+  LICENCIAMENTO: {
+    EMPREENDIMENTOS: {
+      LIST: "/licenciamento/empreendimentos",
+      DETAIL: (id: number | string) => `/licenciamento/empreendimentos/visualizar/${id}`,
+      CREATE: "/licenciamento/empreendimentos/novo",
+      EDIT: (id: number | string) => `/licenciamento/empreendimentos/${id}/editar`,
+    },
+  },
+  ADMINISTRACAO: {
+    ATIVIDADES: {
+      LIST: "/administracao/atividades",
+      DETAIL: (id: number | string) => `/administracao/atividades/visualizar/${id}`,
+      CREATE: "/administracao/atividades/novo",
+      EDIT: (id: number | string) => `/administracao/atividades/${id}/editar`,
+    },
+    DETERMINANTES: {
+      LIST: "/administracao/determinantes",
+      DETAIL: (id: number | string) => `/administracao/determinantes/visualizar/${id}`,
+      CREATE: "/administracao/determinantes/novo",
+      EDIT: (id: number | string) => `/administracao/determinantes/${id}/editar`,
+    },
+    GRUPO_ATIVIDADES: {
+      LIST: "/administracao/grupo-atividades",
+      DETAIL: (id: number | string) => `/administracao/grupo-atividades/visualizar/${id}`,
+      CREATE: "/administracao/grupo-atividades/novo",
+      EDIT: (id: number | string) => `/administracao/grupo-atividades/${id}/editar`,
+    },
+    TIPO_PROCESSO: {
+      LIST: "/administracao/tipo-processo",
+      DETAIL: (id: number | string) => `/administracao/tipo-processo/visualizar/${id}`,
+      CREATE: "/administracao/tipo-processo/novo",
+      EDIT: (id: number | string) => `/administracao/tipo-processo/${id}/editar`,
+    },
+    PORTE_EMPREENDIMENTO: {
+      LIST: "/administracao/porte-empreendimento",
+      DETAIL: (id: number | string) => `/administracao/porte-empreendimento/visualizar/${id}`,
+      CREATE: "/administracao/porte-empreendimento/novo",
+      EDIT: (id: number | string) => `/administracao/porte-empreendimento/${id}/editar`,
+    },
+    POTENCIAL_POLUIDOR: {
+      LIST: "/administracao/potencial-poluidor",
+      DETAIL: (id: number | string) => `/administracao/potencial-poluidor/visualizar/${id}`,
+      CREATE: "/administracao/potencial-poluidor/novo",
+      EDIT: (id: number | string) => `/administracao/potencial-poluidor/${id}/editar`,
+      REORDER: "/administracao/potencial-poluidor/ordenar",
+    },
+    TIPO_LICENCA: {
+      LIST: "/administracao/tipo-licenca",
+      DETAIL: (id: number | string) => `/administracao/tipo-licenca/visualizar/${id}`,
+      CREATE: "/administracao/tipo-licenca/novo",
+      EDIT: (id: number | string) => `/administracao/tipo-licenca/${id}/editar`,
+    },
+    UNIDADE_MEDIDA: {
+      LIST: "/administracao/unidade-medida",
+      DETAIL: (id: number | string) => `/administracao/unidade-medida/visualizar/${id}`,
+      CREATE: "/administracao/unidade-medida/novo",
+      EDIT: (id: number | string) => `/administracao/unidade-medida/${id}/editar`,
+    },
+    REGRA_CALCULO_TAXAS: {
+      LIST: "/administracao/regra-calculo-taxas",
+      DETAIL: (id: number | string) => `/administracao/regra-calculo-taxas/visualizar/${id}`,
+      CREATE: "/administracao/regra-calculo-taxas/novo",
+      EDIT: (id: number | string) => `/administracao/regra-calculo-taxas/${id}/editar`,
+    },
+  },
+} as const;
